@@ -89,8 +89,11 @@ EXTRA_DIST = \
 	.ci/windows-build.sh \
 	.ci/windows-prepare.sh \
 	.editorconfig \
-	.github/workflows/build-and-test.yml \
-	.github/workflows/freebsd.yml \
+	.github.orig/workflows/build-and-test.yml \
+	.github.orig/workflows/freebsd.yml \
+	.github/FUNDING.yml \
+	.github/workflows/builds.yml \
+	.github/workflows/commits.yml \
 	.readthedocs.yaml \
 	appveyor.yml \
 	boot.sh \
